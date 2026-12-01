@@ -39,7 +39,7 @@ The node can also be used as a tool by the n8n AI Agent.
 
 ## Credentials
 
-1. In the [Oxylabs dashboard](https://dashboard.oxylabs.io), create a **Web API** instance, open it, and copy the API key shown at the top of the instance page.
+1. In the [Oxylabs dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-web-api&groupid=877), create a **Web API** instance, open it, and copy the API key shown at the top of the instance page.
 2. In n8n, create an **Oxylabs Web API** credential and paste the key.
 
 The key is sent as `Authorization: Bearer <key>`. **Test** checks it with a free call that lists the scrapers.
