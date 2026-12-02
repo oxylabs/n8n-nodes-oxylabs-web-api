@@ -1,4 +1,4 @@
-[![Oxylabs promo code](https://github.com/oxylabs/n8n-nodes-oxylabs-web-api/blob/main/n8n%20nodes%20oxylabs%20web%20api.png)](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-web-api&utm_campaign=banner&groupid=877)
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/158-n8n-web-api.png)](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-web-api&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-web-api&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
