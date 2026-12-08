@@ -21,6 +21,28 @@ This is an n8n community node for the [Oxylabs Web API](https://oxylabs.io/?utm_
 [Usage](#usage) ·
 [Resources](#resources)
 
+- [What is the Oxylabs Web API node?](#what-is-the-oxylabs-web-api-node)
+- [Installation](#installation)
+- [Operations](#operations)
+- [Credentials](#credentials)
+- [Compatibility](#compatibility)
+- [Usage](#usage)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Resources](#resources)
+- [Contacts](#contacts)
+
+## What is the Oxylabs Web API node?
+
+This is an n8n web scraping node: a community node that puts Oxylabs Web API inside an n8n workflow,
+so a step in your automation can fetch a live page or a search result and pass structured data to
+whatever comes next.
+
+Without it, scraping from n8n means an HTTP Request node, hand-built auth, your own retry logic and
+your own parsing. The node replaces all of that with a credential and a dropdown: pick the scraper,
+fill in the parameters, and the output arrives as JSON that the following nodes can read.
+
 ## Installation
 
 Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation, and install the package `n8n-nodes-oxylabs-web-api`.
@@ -80,6 +102,58 @@ Each output item says which parser answered in its `parser` field.
 ### Errors
 
 A wrong key, a spent quota (429 `QUOTA_EXCEEDED`) and invalid parameters fail at once with a message that says what to fix. Rate limits and transient server errors are retried twice with backoff. Faulted requests are not charged; quote the `request_id` in the error to Oxylabs support if one keeps failing.
+
+## Practical use cases
+
+| Workflow | What the node does in it |
+| --- | --- |
+| Price watch into a spreadsheet | Scrape a product page on a schedule, append the parsed price to Google Sheets |
+| Lead enrichment | Take a company domain from a CRM trigger, scrape the site, write the result back |
+| Daily search-ranking report | Run the same queries each morning, send the positions to Slack or email |
+| Content pipeline | Scrape an article, pass the text to an AI node for a summary, publish the summary |
+| Stock alerts | Poll a listing and branch on availability, so a message is only sent when something changes |
+| Feeding a database | Scrape on a schedule and insert rows, with n8n handling the retries around it |
+
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-web-api&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### How do I install a community node in n8n?
+
+Through n8n's own community-nodes installer, with this package's npm name — the Installation section
+above gives the exact steps. Self-hosted instances allow community nodes by default.
+
+### What credentials does it need?
+
+A Web API key, created in the Oxylabs Dashboard and stored as an n8n credential. The Credentials
+section above shows where it goes.
+
+### What happens when a page is slow or queued?
+
+The node handles the wait for you; the "Slow pages and queued scrapes" section above explains the
+behaviour and what to expect in the output.
+
+### Can I pass my own scraper parameters?
+
+Yes. The Parameters field takes the scraper's own request body as JSON, so anything the API accepts
+can be set from the workflow.
+
+### Does it return parsed data or raw HTML?
+
+Both are available — the Structured data section above shows how to ask for parsed output rather
+than markup.
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-web-api&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
 
 ## Resources
 
