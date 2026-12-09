@@ -114,7 +114,7 @@ export const operationProperties: INodeProperties[] = [
 			{
 				name: 'Scrape a URL',
 				value: 'scrapeUrl',
-				description: 'Read any page, including JavaScript-heavy and bot-protected ones',
+				description: 'Read any page, including JavaScript-heavy and complex ones',
 				action: 'Scrape a URL',
 			},
 		],

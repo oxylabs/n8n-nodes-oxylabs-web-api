@@ -10,7 +10,7 @@
 
 # n8n-nodes-oxylabs-web-api
 
-This is an n8n community node for the [Oxylabs Web API](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-web-api&groupid=877). It lets your workflows and AI agents search the live web and read any page, including JavaScript-heavy and bot-protected ones, as Markdown, HTML, a screenshot or structured JSON.
+This is an n8n community node for the [Oxylabs Web API](https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-web-api&groupid=877). It lets your workflows and AI agents search the live web and read any page, including JavaScript-heavy and complex ones, as Markdown, HTML, a screenshot or structured JSON.
 
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/sustainable-use-license/) workflow automation platform.
 
@@ -116,7 +116,7 @@ A wrong key, a spent quota (429 `QUOTA_EXCEEDED`) and invalid parameters fail at
 
 ## Why choose Oxylabs?
 
-- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Improves web access reliability:** CAPTCHA handling, JavaScript rendering and browser parameter configuration included, with proxy rotation handled by the service, not your code.
 - **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
 - **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
 - **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=n8n-nodes-oxylabs-web-api&groupid=877).

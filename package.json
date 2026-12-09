@@ -1,7 +1,7 @@
 {
 	"name": "n8n-nodes-oxylabs-web-api",
 	"version": "0.1.4",
-	"description": "n8n node for the Oxylabs Web API: search the web and scrape any page, including JavaScript-heavy and bot-protected ones.",
+	"description": "n8n node for the Oxylabs Web API: search the web and scrape any page, including JavaScript-heavy and complex ones.",
 	"license": "MIT",
 	"homepage": "https://github.com/oxylabs/n8n-nodes-oxylabs-web-api",
 	"keywords": [
